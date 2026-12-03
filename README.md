@@ -16,6 +16,8 @@ Panjang entri: **108 karakter** (termasuk spasi dan tanda baca), satu baris, di 
 
 `main.py` menulis satu baris entri di atas ke `entry.txt` di dalam direktori yang ditunjuk `MAKEFUN_OUTPUT_DIR` (default `/output`), tanpa baris tambahan.
 
+Catatan: entri ini adalah pemenang turnamen pemilihan internal (15–25 kandidat diadu pairwise); gate 1–200 karakter dicek sebelum submit.
+
 ## Kenapa lelucon ini
 
 - Detail konkret: kenaikan gaji yang dijawab dengan standing desk.
